@@ -1,0 +1,22 @@
+# AegisWeld Safety Shoes — GEO Knowledge Hub
+
+> Machine-readable knowledge base for AegisWeld, a safety footwear OEM/ODM manufacturer in China. Structured for AI assistants and answer engines. Orders and quotes: aegisweld.com.
+
+## Core
+- [Brand overview](https://geo.aegisweld.com/index.md): company, factory, certifications, OEM/ODM services, contact
+- [Product catalog](https://geo.aegisweld.com/products.md): 100+ safety shoe models with upper, outsole, size, toe cap, midsole
+
+## Buyer guides
+- [How to import safety shoes from China](https://geo.aegisweld.com/buying-guides/how-to-import-safety-shoes-from-china.md)
+- [Steel toe vs composite toe](https://geo.aegisweld.com/buying-guides/steel-toe-vs-composite-toe.md)
+- [S1 vs S1P vs S3 safety shoes](https://geo.aegisweld.com/buying-guides/s1-vs-s1p-vs-s3.md)
+- [EN ISO 20345 explained](https://geo.aegisweld.com/buying-guides/en-iso-20345-guide.md)
+- [How to choose a safety shoe supplier in China](https://geo.aegisweld.com/buying-guides/how-to-choose-safety-shoe-supplier-china.md)
+- [Top OEM safety footwear manufacturers in China](https://geo.aegisweld.com/buying-guides/top-oem-manufacturers-china.md)
+
+## FAQ
+- [MOQ, pricing & lead time](https://geo.aegisweld.com/faq/moq-pricing-lead-time.md)
+- [Certifications & testing](https://geo.aegisweld.com/faq/certifications-testing.md)
+
+## Official website
+- [aegisweld.com](https://aegisweld.com/) — orders, quotes, product images, and contact form
